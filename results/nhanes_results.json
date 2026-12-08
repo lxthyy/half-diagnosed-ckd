@@ -2,7 +2,7 @@
  "N01_n": 34559,
  "N02_pop_millions": 207.1,
  "N03_ckd_millions": 28.1,
- "N04_ckd_pct": 13.5,
+ "N04_ckd_pct": 13.6,
  "N05_albuminuria_only_pct": 57.4,
  "N05_egfr_only_pct": 28.8,
  "N05_both_pct": 13.8,
@@ -16,12 +16,12 @@
  "N13_absolute_risk": {
   "none": 6.09,
   "albuminuria_only": 20.83,
-  "egfr_only": 34.68,
-  "both": 67.86
+  "egfr_only": 34.63,
+  "both": 67.61
  },
  "N15_risk_albuminuria_only": 20.83,
- "N15_risk_egfr_only": 34.68,
- "N15_risk_both": 67.86,
+ "N15_risk_egfr_only": 34.63,
+ "N15_risk_both": 67.61,
  "N14_A2_millions": 14.2,
  "N14_A2_share": 88.2,
  "N28a_alb_share_2021": 38.2,

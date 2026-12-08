@@ -1,127 +1,131 @@
 {
-  "_说明": "冻结值来自 冻结清单_唯一版_v2.04_DS。tol 为允许误差；null 表示该模块不产生此键。",
-  "lis_counts": {
-    "L01_rows": [
-      14761983,
-      0
-    ],
-    "L02_target_persons": [
-      103196,
-      0
-    ],
-    "L03_minors_pct": [
-      8.1,
-      0.1
-    ],
-    "L04_creatinine_rows": [
-      154981,
-      0
-    ],
-    "L05_uacr_rows": [
-      5170,
-      0
-    ],
-    "L06_urine_albumin_rows": [
-      6408,
-      0
-    ],
-    "L07_ratio": [
-      30.0,
-      0.1
-    ],
-    "L08_paired": [
-      2006,
-      0
-    ],
-    "L10_checkup_persons": [
-      15084,
-      0
-    ],
-    "L11_checkup_urine": [
-      11320,
-      2
-    ]
-  },
-  "lis_coverage": {
-    "lowegfr_n": [
-      9163,
-      50
-    ],
-    "coverage_pct": [
-      9.8,
-      0.5
-    ]
-  },
-  "lis_dipstick": {
-    "A2_sens_strict": [
-      55.6,
-      2.0
-    ],
-    "A2_sens_trace": [
-      68.9,
-      2.0
-    ],
-    "A3_sens_strict": [
-      97.5,
-      1.0
-    ]
-  },
-  "nh_analysis": {
-    "N01_n": [
-      34559,
-      0
-    ],
-    "N02_pop_millions": [
-      207.1,
-      0.2
-    ],
-    "N03_ckd_millions": [
-      28.1,
-      0.1
-    ],
-    "N04_ckd_pct": [
-      13.6,
-      0.1
-    ],
-    "N05_albuminuria_only_pct": [
-      57.4,
-      0.1
-    ],
-    "N10_deaths10": [
-      3112,
-      0
-    ],
-    "N28a_alb_share_2021": [
-      38.2,
-      0.5
-    ],
-    "N28b_egfr_share_2021": [
-      32.0,
-      0.5
-    ],
-    "N11_age_sex_albuminuria_only": [
-      2.35,
-      0.01
-    ],
-    "N11_age_sex_egfr_only": [
-      1.83,
-      0.01
-    ],
-    "N11_age_sex_both": [
-      4.61,
-      0.01
-    ],
-    "N12_full_albuminuria_only": [
-      1.98,
-      0.01
-    ],
-    "N12_full_egfr_only": [
-      1.75,
-      0.01
-    ],
-    "N12_full_both": [
-      3.72,
-      0.01
-    ]
-  }
+ "_说明": "冻结值来自 冻结清单_唯一版_v2.10_DS。tol 为允许误差；null 表示该模块不产生此键。",
+ "lis_counts": {
+  "L01_rows": [
+   14761983,
+   0
+  ],
+  "L02_target_persons": [
+   103196,
+   0
+  ],
+  "L03_minors_pct": [
+   8.1,
+   0.1
+  ],
+  "L04_creatinine_rows": [
+   154981,
+   0
+  ],
+  "L05_uacr_rows": [
+   5170,
+   0
+  ],
+  "L06_urine_albumin_rows": [
+   6408,
+   0
+  ],
+  "L07_ratio": [
+   30.0,
+   0.1
+  ],
+  "L08_paired": [
+   2006,
+   0
+  ],
+  "L10_checkup_persons": [
+   15084,
+   0
+  ],
+  "L11_checkup_urine": [
+   11321,
+   1
+  ],
+  "L12_checkup_quant": [
+   3,
+   0
+  ]
+ },
+ "lis_coverage": {
+  "lowegfr_n": [
+   9136,
+   0
+  ],
+  "coverage_pct": [
+   9.8,
+   0.1
+  ]
+ },
+ "lis_dipstick": {
+  "A2_sens_strict": [
+   55.6,
+   2.0
+  ],
+  "A2_sens_trace": [
+   68.9,
+   2.0
+  ],
+  "A3_sens_strict": [
+   97.5,
+   1.0
+  ]
+ },
+ "nh_analysis": {
+  "N01_n": [
+   34559,
+   0
+  ],
+  "N02_pop_millions": [
+   207.1,
+   0.2
+  ],
+  "N03_ckd_millions": [
+   28.1,
+   0.1
+  ],
+  "N04_ckd_pct": [
+   13.6,
+   0.1
+  ],
+  "N05_albuminuria_only_pct": [
+   57.4,
+   0.1
+  ],
+  "N10_deaths10": [
+   3112,
+   0
+  ],
+  "N28a_alb_share_2021": [
+   38.2,
+   0.5
+  ],
+  "N28b_egfr_share_2021": [
+   32.0,
+   0.5
+  ],
+  "N11_age_sex_albuminuria_only": [
+   2.35,
+   0.01
+  ],
+  "N11_age_sex_egfr_only": [
+   1.83,
+   0.01
+  ],
+  "N11_age_sex_both": [
+   4.61,
+   0.01
+  ],
+  "N12_full_albuminuria_only": [
+   1.98,
+   0.01
+  ],
+  "N12_full_egfr_only": [
+   1.75,
+   0.01
+  ],
+  "N12_full_both": [
+   3.72,
+   0.01
+  ]
+ }
 }

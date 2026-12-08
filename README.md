@@ -39,7 +39,7 @@ python code/run_all.py
 
 | Output | Key figures |
 |---|---|
-| `lis_results.json` | 9,136 patients with eGFR <60; 898 (9.8%) albumin quantified; 5,687 (62.2%) any urine examination |
+| `results/lis_coverage.json` + `results/lis_counts.json` | 9,136 patients with eGFR <60; 898 (9.8%) albumin quantified; 5,687 (62.2%) any urine examination |
 | `nhanes_results.json` | 34,559 adults; CKD 28.1 million (13.6%); ten-year mortality 20.34% vs 6.09% |
 | `replication_2001_2004.json` | 8,510 adults; phenotype composition 58.0/29.8/12.1 |
 

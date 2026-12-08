@@ -82,7 +82,7 @@ scr_by_person = defaultdict(dict)
 for (key, dt), v in day.items():
     if not v["serum"] or not v["scr"]:
         continue
-    cands = [x for x in v["scr"] if x < 1500]
+    cands = [x for x in v["scr"] if x < 2000]
     if cands:
         scr_by_person[key][dt] = min(cands)
 

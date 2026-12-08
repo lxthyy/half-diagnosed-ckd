@@ -70,7 +70,7 @@ for (key, d), v in day.items():
     # 才把 肌酐 视为血清；且在有尿面板时取较小值。
     if not v["serum_panel"]:
         continue
-    cands = [x for x in vals if x < 1500]
+    cands = [x for x in vals if x < 2000]
     if not cands:
         continue
     serum = min(cands) if v["urine_panel"] else min(cands)

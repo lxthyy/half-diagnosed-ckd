@@ -85,7 +85,7 @@ def main():
                     check.add(key)
                     if it in URINE or it in PROT:
                         check_items[key].add("urine")
-                    if it in UACR and dt:
+                    if (it in UACR or it in UALB) and dt:
                         check_uacr[key].add(dt)
                 if dt and (it in SCR or it in UACR or it in SERUM or it in URINE):
                     e = day[(key, dt)]
