@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this repository."
+title: "The half-diagnosed CKD: reproduction code and aggregated results"
+authors:
+  - family-names: Li
+    given-names: Xin
+    orcid: "https://orcid.org/0009-0007-6503-8981"
+    affiliation: "Department of Laboratory Medicine, Taihe Hospital, Hubei University of Medicine"
+version: 1.0.0
+date-released: "2026-12-08"
+license: MIT

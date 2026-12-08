@@ -1,0 +1,11 @@
+{
+ "pairs": 3582,
+ "A2_strict_sens": 55.6,
+ "A2_strict_npv": 68.8,
+ "A3_strict_sens": 97.5,
+ "A3_strict_npv": 98.2,
+ "A2_trace_sens": 68.9,
+ "A2_trace_npv": 73.4,
+ "A3_trace_sens": 98.3,
+ "A3_trace_npv": 98.5
+}

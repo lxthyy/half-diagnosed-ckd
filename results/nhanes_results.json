@@ -1,0 +1,89 @@
+{
+ "N01_n": 34559,
+ "N02_pop_millions": 207.1,
+ "N03_ckd_millions": 28.1,
+ "N04_ckd_pct": 13.5,
+ "N05_albuminuria_only_pct": 57.4,
+ "N05_egfr_only_pct": 28.8,
+ "N05_both_pct": 13.8,
+ "N08_age_alb": 52.7,
+ "N08_age_low": 70.5,
+ "N09_egfr_alb": 95.7,
+ "N09_egfr_low": 50.3,
+ "N09_uacr_median_alb": 65.47237076648841,
+ "N09_uacr_median_low": 8.516685001833515,
+ "N10_deaths10": 3112,
+ "N13_absolute_risk": {
+  "none": 6.09,
+  "albuminuria_only": 20.83,
+  "egfr_only": 34.68,
+  "both": 67.86
+ },
+ "N15_risk_albuminuria_only": 20.83,
+ "N15_risk_egfr_only": 34.68,
+ "N15_risk_both": 67.86,
+ "N14_A2_millions": 14.2,
+ "N14_A2_share": 88.2,
+ "N28a_alb_share_2021": 38.2,
+ "N28b_egfr_share_2021": 32.0,
+ "N24_N26_yield": [
+  {
+   "band": "20-34",
+   "egfr": 2.1,
+   "uacr": 52.5,
+   "ratio": 24.9
+  },
+  {
+   "band": "35-49",
+   "egfr": 9.1,
+   "uacr": 72.2,
+   "ratio": 7.9
+  },
+  {
+   "band": "50-64",
+   "egfr": 41.8,
+   "uacr": 95.4,
+   "ratio": 2.3
+  },
+  {
+   "band": "65-79",
+   "egfr": 182.9,
+   "uacr": 168.4,
+   "ratio": 0.9
+  },
+  {
+   "band": "80-+",
+   "egfr": 417.1,
+   "uacr": 304.5,
+   "ratio": 0.7
+  }
+ ],
+ "N11_age_sex": {
+  "albuminuria_only": 2.35,
+  "egfr_only": 1.83,
+  "both": 4.61
+ },
+ "N11_age_sex_albuminuria_only": 2.35,
+ "N11_age_sex_egfr_only": 1.83,
+ "N11_age_sex_both": 4.61,
+ "N11_age_sex_unused": {
+  "albuminuria_only": 2.35,
+  "egfr_only": 1.83,
+  "both": 4.61
+ },
+ "age_sex_n": 29113,
+ "N12_full": {
+  "albuminuria_only": 1.98,
+  "egfr_only": 1.75,
+  "both": 3.72
+ },
+ "N12_full_albuminuria_only": 1.98,
+ "N12_full_egfr_only": 1.75,
+ "N12_full_both": 3.72,
+ "N12_full_unused": {
+  "albuminuria_only": 1.98,
+  "egfr_only": 1.75,
+  "both": 3.72
+ },
+ "full_n": 29113
+}

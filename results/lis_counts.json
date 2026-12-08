@@ -1,0 +1,32 @@
+{
+ "L01_rows": 14761983,
+ "L02_target_persons": 103196,
+ "L03_minors": 8324,
+ "L03_minors_pct": 8.1,
+ "L04_creatinine_rows": 154981,
+ "L05_uacr_rows": 5170,
+ "L06_urine_albumin_rows": 6408,
+ "L07_ratio": 30.0,
+ "L10_checkup_persons": 15084,
+ "L11_checkup_urine": 11321,
+ "L12_checkup_quant": 2,
+ "L08_paired": 2006,
+ "L09_pheno": {
+  "both": 486,
+  "alb_only": 523,
+  "normal": 799,
+  "egfr_only": 198
+ },
+ "L14_dept": {
+  "体检中心": 6742.5,
+  "心血管内科门诊": 1491.2,
+  "内分泌风湿病科门诊": 5.4,
+  "肾病内科门诊": 8.3,
+  "肿瘤科门诊": 211.6,
+  "肾病内科病房": 1.6,
+  "神经重症医学科(ICU)": 2052.0,
+  "感染性疾病门诊": 739.0,
+  "神经内科门诊": 2746.0,
+  "血液内科病房": 16.4
+ }
+}
