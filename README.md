@@ -43,6 +43,13 @@ python code/run_all.py
 | `nhanes_results.json` | 34,559 adults; CKD 28.1 million (13.6%); ten-year mortality 20.34% vs 6.09% |
 | `replication_2001_2004.json` | 8,510 adults; phenotype composition 58.0/29.8/12.1 |
 
+## Known difference
+
+Stage-specific coverage in `results/lis_coverage.json` may differ by up to 0.1
+percentage points from Table 2 of the article because of a within-day serum
+creatinine selection rule. The primary estimate (9,136 patients; 898 with
+albumin quantified, 9.8%) is identical.
+
 ## License
 
 Code: MIT. Aggregated results: CC BY 4.0.
