@@ -1,0 +1,120 @@
+{
+  "_meta": {
+    "version": "1.00",
+    "date": "2026-12-11",
+    "purpose": "CKD 白蛋白尿论文新增分析（PAF / E-value / 分级 HR / 重复测量 / Panel B），供 KIR 改稿引用",
+    "data_file": "analysis_dataset_v1.01.csv (n=34,559; 7 cycles 2005-2018)",
+    "rules": "本文件是新增分析数字的唯一权威；正文引用本版本号。"
+  },
+  "paf": {
+    "model_hr": 1.98,
+    "prevalence_10yr_weighted_pct": 7.32,
+    "paf_pct": 6.7,
+    "attributable_deaths": 131,
+    "denominator": {
+      "cycles": "2005-2006, 2007-2008, 2009-2010",
+      "n": 14785,
+      "events": 1959,
+      "note": "absolute_risk 表按原始分组为 n=14801；此处 14785 为剔除 t10 缺失后的分析样本，差 16 人。"
+    },
+    "sensitivity": {
+      "model_hr": 2.95,
+      "paf_pct": 12.5,
+      "attributable_deaths": 245
+    },
+    "label_note": "6.7% 为人群归因分数（分母 1959 例死亡）；38.2% 为 CKD 死亡中发生在该表型的比例，两者不同，正文须各带标签。"
+  },
+  "e_value": {
+    "hr_1.98": 3.37,
+    "hr_2.95": 5.35,
+    "formula": "E = HR + sqrt(HR*(HR-1))"
+  },
+  "graded_albuminuria": {
+    "definition": "限 eGFR>=60；A1 <30，A2 30<=UACR<300，A3 >=300；完全病例",
+    "categories_n": {
+      "A1": 24096,
+      "A2": 2383,
+      "A3": 337
+    },
+    "events_by_category": {
+      "A1": 1303,
+      "A2": 394,
+      "A3": 73
+    },
+    "denominator": "eGFR>=60 complete-case Cox sample, n=26816, events=1770; raw eGFR>=60: n=31766, events=2119",
+    "age_sex": {
+      "A2": [
+        2.27,
+        1.97,
+        2.62
+      ],
+      "A3": [
+        3.18,
+        2.33,
+        4.34
+      ]
+    },
+    "full": {
+      "A2": [
+        1.94,
+        1.69,
+        2.23
+      ],
+      "A3": [
+        2.5,
+        1.85,
+        3.38
+      ]
+    },
+    "trend_per_category": [
+      1.77,
+      1.59,
+      1.96
+    ],
+    "trend_p": 3.3e-27,
+    "crosscheck_note": "全校正 A2=1.94 与主模型 albuminuria-only 1.98 方向与量级一致（不同模型、不同样本），不称交叉验证。",
+    "grade_note": "A3 HR 在 2.50-2.51 间随 lifelines 数值精度微跳，本文件锁定 2.50 (1.85-3.38)，与 graded_a123.py 输出一致。",
+    "variance_method": "lifelines weights_col + robust=True（model-based robust），非 strata/PSU 设计方差；与主模型口径一致。设计方差版作为补充分析，待补。"
+  },
+  "repeat_measurement": {
+    "variable": "URDACT2 (NHANES ALB_CR_F)",
+    "cycle": "2009-2010",
+    "n_repeat": 4952,
+    "n_base": 402,
+    "n_persist": 170,
+    "persist_pct_unweighted": 42.3,
+    "persist_pct_weighted": 38.3,
+    "share_confirmed_alb_only_pct": 30.7,
+    "share_confirmed_egfr_only_pct": 49.8,
+    "share_confirmed_both_pct": 19.5,
+    "note": "42.3% = 170/402（首次判为 albuminuria-only 且有重复测量者中的持续率，未加权）；30.7% = 确认型 CKD 中 albuminuria-only 的加权占比（分母 n=4952）。两者分母不同，不可互替。"
+  },
+  "panel_b": {
+    "weights": "survey weight w",
+    "a2_definition": "30 <= UACR < 300",
+    "full_2005_2018": {
+      "n_A2": 3595,
+      "RAS_indicated_per_1000": 607.4,
+      "RAS_used_per_1000": 341.7,
+      "SGLT2_indicated_per_1000": 283.4,
+      "SGLT2_used_per_1000": 4.2,
+      "n_SGLT2_users": 11
+    },
+    "window_2015_2018": {
+      "n_A2": 1051,
+      "RAS_indicated_per_1000": 635.5,
+      "RAS_used_per_1000": 382.0,
+      "SGLT2_indicated_per_1000": 314.4,
+      "SGLT2_used_per_1000": 13.6,
+      "n_SGLT2_users": 11
+    },
+    "notes": [
+      "全部 11 名 SGLT2 使用者均落在 2015-2018 窗口，故窗口值应报 13.6/1000，全期 4.2/1000 仅作对照。",
+      "NHANES 处方为自报，可能低估；SGLT2 2013 年后上市。"
+    ]
+  },
+  "verified_by": {
+    "method": "Python lifelines 加权 robust（graded、主模型）；Panel B 由 panelB_weighted.py 独立重算；PAF 由 paf_10yr.py 直接计算。全部脚本在包内，相对路径可重跑。",
+    "date": "2026-12-11"
+  }
+}

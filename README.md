@@ -1,8 +1,8 @@
-# The half-diagnosed CKD
+# Albuminuria is the larger, unmeasured half of chronic kidney disease
 
 Reproduction code and aggregated results for:
 
-> **The half-diagnosed CKD: albuminuria is missing from most chronic kidney disease cases**
+> **Albuminuria is the larger, unmeasured half of chronic kidney disease**
 
 ## What is here
 
@@ -58,3 +58,12 @@ Code: MIT. Aggregated results: CC BY 4.0.
 
 Xin Li, MD — Department of Laboratory Medicine, Taihe Hospital, Hubei University
 of Medicine — lixin@taihehospital.com
+
+## New analyses (11 December 2026)
+
+| Script | Output |
+|---|---|
+| `code/paf_10yr.py` | Population attributable fraction on the 10-year cohort (6.7%, 131 deaths) |
+| `code/graded_a123.py` | Graded albuminuria hazard ratios (A2 1.94, A3 2.50, trend 1.77) |
+| `code/panelB_weighted.py` | Treatment indication and use per 1,000 (RAS 607/342; SGLT2 283/4.2) |
+| `code/results_new_analyses_v1.00.json` | Frozen values for the three analyses above |
