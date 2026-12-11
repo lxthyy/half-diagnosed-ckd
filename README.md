@@ -67,3 +67,21 @@ of Medicine — lixin@taihehospital.com
 | `code/graded_a123.py` | Graded albuminuria hazard ratios (A2 1.94, A3 2.50, trend 1.77) |
 | `code/panelB_weighted.py` | Treatment indication and use per 1,000 (RAS 607/342; SGLT2 283/4.2) |
 | `code/results_new_analyses_v1.00.json` | Frozen values for the three analyses above |
+
+## Reproducing the new analyses (PAF, graded HR, treatment gap)
+
+These scripts need the frozen analytic dataset:
+
+    analysis_dataset_v1.01.csv
+
+Place it at `data/analysis_dataset_v1.01.csv`, or point to it explicitly:
+
+    export CKD_DATASET=/path/to/analysis_dataset_v1.01.csv
+
+Then, from `code/`:
+
+    python paf_10yr.py
+    python graded_a123.py
+    python panelB_weighted.py
+
+Expected outputs are listed in `code/results_new_analyses_v1.00.json`. The dataset itself is not redistributed here; see `docs/DATA_AVAILABILITY.md`.

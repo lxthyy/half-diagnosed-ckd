@@ -17,7 +17,27 @@ import pandas as pd
 sys.stdout.reconfigure(encoding="utf-8")
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DATA = os.path.join(HERE, "..", "..", "Reproducibility_复现", "AJKD源_v1.01", "analysis_dataset_v1.01.csv")
+
+def _dataset_path():
+    """定位冻结数据集：环境变量 CKD_DATASET > 仓库 data/ > 原始复现目录。"""
+    cands = []
+    env = os.environ.get("CKD_DATASET")
+    if env:
+        cands.append(env)
+    cands += [
+        os.path.join(HERE, "..", "data", "analysis_dataset_v1.01.csv"),
+        os.path.join(HERE, "..", "..", "data", "analysis_dataset_v1.01.csv"),
+        os.path.join(HERE, "..", "..", "Reproducibility_复现", "AJKD源_v1.01", "analysis_dataset_v1.01.csv"),
+    ]
+    for c in cands:
+        if c and os.path.exists(c):
+            return c
+    raise SystemExit(
+        "analysis_dataset_v1.01.csv not found. Set CKD_DATASET=/path/to/file, "
+        "or place it at data/analysis_dataset_v1.01.csv. See docs/DATA_AVAILABILITY.md."
+    )
+
+DATA = _dataset_path()
 
 TEN = ["2005-2006", "2007-2008", "2009-2010"]
 
