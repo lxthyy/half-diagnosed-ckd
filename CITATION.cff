@@ -6,6 +6,6 @@ authors:
     given-names: Xin
     orcid: "https://orcid.org/0009-0007-6503-8981"
     affiliation: "Department of Laboratory Medicine, Taihe Hospital, Hubei University of Medicine"
-version: 1.1.0
-date-released: "2026-12-11"
+version: 1.2.0
+date-released: "2026-12-21"
 license: MIT

@@ -39,16 +39,19 @@ python code/run_all.py
 
 | Output | Key figures |
 |---|---|
-| `results/lis_coverage.json` + `results/lis_counts.json` | 9,136 patients with eGFR <60; 898 (9.8%) albumin quantified; 5,687 (62.2%) any urine examination |
+| `results/LIS_audit_freeze_v1.00.json` + `code/freeze_lis_audit_v1.00.py` | 103,196 target; 9,136 eGFR <60; 898 (9.8%) UACR; 5,771 (63.2%) any urine; 577 persistent (126 UACR); 2,006 paired; 4,144 projection |
 | `nhanes_results.json` | 34,559 adults; CKD 28.1 million (13.6%); ten-year mortality 20.34% vs 6.09% |
 | `replication_2001_2004.json` | 8,510 adults; phenotype composition 58.0/29.8/12.1 |
 
-## Known difference
+## LIS audit freeze (2026-12-21)
 
-Stage-specific coverage in `results/lis_coverage.json` may differ by up to 0.1
-percentage points from Table 2 of the article because of a within-day serum
-creatinine selection rule. The primary estimate (9,136 patients; 898 with
-albumin quantified, 9.8%) is identical.
+`results/LIS_audit_freeze_v1.00.json` is the current LIS freeze and supersedes
+the earlier any-urine count. Key values: 103,196 target patients; 9,136 with
+ever eGFR <60; 898 (9.8%) with UACR; 5,771 (63.2%) with any urine examination;
+577 persistent eGFR <60 (126 with UACR, 21.8%); 2,006 paired; 4,144 projection.
+Run `python code/freeze_lis_audit_v1.00.py` after pointing the `D` (18 CSV exports)
+and `OUT_DIR` constants at the top of the script to your local paths. The any-urine
+definition is a fixed 22-string list, of which 20 items occur in these data.
 
 ## License
 

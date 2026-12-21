@@ -1,0 +1,278 @@
+{
+ "freeze": "LIS_audit_freeze_v1.00",
+ "generated": "2026-12-21",
+ "source_dir": "C:\\Users\\lxddz\\Desktop\\科研稿件总库\\99_外部数据\\原始数据_LIS导出\\检验结果\\检验结果",
+ "window": {
+  "start": "2026-01-01",
+  "end": "2026-06-30"
+ },
+ "filters": {
+  "encoding": "GB18030",
+  "fields": 10,
+  "dedup_key": "(name, sex, age) exact strings",
+  "target_items": 12,
+  "creatinine_cap_umol_L": 2000,
+  "serum_panel_required": true,
+  "daily_creatinine": "minimum",
+  "egfr": "CKD-EPI 2021",
+  "audit_age": ">=18",
+  "pair_age": "20-120",
+  "uacr": "direct UACR only; no urine protein/creatinine ratio",
+  "a_category": "maximum recorded UACR among tested",
+  "department": "date of lowest eGFR",
+  "persistent": ">=2 eGFR<60 dates, max-min >=90 days"
+ },
+ "rows": 14761983,
+ "bad_field_rows": 0,
+ "input_files": [
+  {
+   "file": "检验结果1.csv",
+   "bytes": 72750459,
+   "sha256": "f96d78c984539922515aebcecfaeedb1bb187d5939667fe700344c582be418f6"
+  },
+  {
+   "file": "检验结果10.csv",
+   "bytes": 86474671,
+   "sha256": "a3989ed3ad814c568745c61229ea52a636c362a3973a20c2f03fd34712c4bff1"
+  },
+  {
+   "file": "检验结果11.csv",
+   "bytes": 85164914,
+   "sha256": "231c2e7bca15a87b3c2f8b961ba36e56f67ccbfcbbf20b88879c9ac7802167b2"
+  },
+  {
+   "file": "检验结果12.csv",
+   "bytes": 89471219,
+   "sha256": "80d2919f454180a7289c2eb60e46b7b1aa81a1cd7a3236deaa22f403e94bbba5"
+  },
+  {
+   "file": "检验结果13.csv",
+   "bytes": 78161291,
+   "sha256": "f284a3beef2bc22da1840fbb5b9468c5065d8c9e0f38413236c4b064f5108821"
+  },
+  {
+   "file": "检验结果14.csv",
+   "bytes": 94602734,
+   "sha256": "c5e3241e7c663f9f0d5d189853c7c75015b048c0c4aeb92b38888b9786b7cc97"
+  },
+  {
+   "file": "检验结果15.csv",
+   "bytes": 87603269,
+   "sha256": "4dc3370ec06b37a96e8d58cfdb153e1ef18dccb97d11587b1f833e1a6f3d8332"
+  },
+  {
+   "file": "检验结果16.csv",
+   "bytes": 91943323,
+   "sha256": "a3af2604eb5a950d09ec0220a59d5d3118fdf5518097a7f17c2341b88ea7ed93"
+  },
+  {
+   "file": "检验结果17.csv",
+   "bytes": 79852476,
+   "sha256": "52f5a75304e3e6df55066ced6ea9932317b608c32ceab6b602c8a017bf284537"
+  },
+  {
+   "file": "检验结果18.csv",
+   "bytes": 89767600,
+   "sha256": "6fcb7d226264812f1d5a9150d121f1b075662cfcb5de9563cda6528ec8deb2c6"
+  },
+  {
+   "file": "检验结果2.csv",
+   "bytes": 78811355,
+   "sha256": "56533be49bc1a3c7a02317ee215ee4068c1d73495fb584dbddca73e589be8e17"
+  },
+  {
+   "file": "检验结果3.csv",
+   "bytes": 84066154,
+   "sha256": "d7fbd2953f6bc5f79036ea201723a5480d3b4c2d4eeb1389c24057b0df8f3731"
+  },
+  {
+   "file": "检验结果4.csv",
+   "bytes": 88972257,
+   "sha256": "ab1b0b0905fa58f4ddf5215d7f4b9589e199ab9c7eef3a716eedb3252b268011"
+  },
+  {
+   "file": "检验结果5.csv",
+   "bytes": 45082577,
+   "sha256": "76da084c3d6a1bc59993e7bcf4e29a6797384b494f9303b983600caabc7d4587"
+  },
+  {
+   "file": "检验结果6.csv",
+   "bytes": 72503980,
+   "sha256": "09bb7a8ef6d9bf680fd59290a52555872dbe945bd9450bad30cde9f36214dfdb"
+  },
+  {
+   "file": "检验结果7.csv",
+   "bytes": 88097766,
+   "sha256": "2d2f92a2aebcbe9821d3eb57dead4445a32e679b72b561db2cbd7a3ab96d9fbd"
+  },
+  {
+   "file": "检验结果8.csv",
+   "bytes": 89326408,
+   "sha256": "948283a8b333b6ccf24b2078320f96be44722bb1c7d4f69aaf788f2709b78fbb"
+  },
+  {
+   "file": "检验结果9.csv",
+   "bytes": 95089833,
+   "sha256": "1cb424a81f3358fdc63eef2179a977ceaa97800d40ef788715bfdd6a34a264c3"
+  }
+ ],
+ "target_persons": 103196,
+ "minors": 8324,
+ "age_missing": 14,
+ "adults": 94858,
+ "checkup": {
+  "all": 15084,
+  "uacr_or_ualb_in_checkup": 3
+ },
+ "low_egfr": {
+  "n": 9136,
+  "uacr_n": 898,
+  "uacr_pct": 9.83,
+  "median_egfr": 31.16,
+  "stages": {
+   "3a": {
+    "n": 4970,
+    "uacr": 284,
+    "pct": 5.7
+   },
+   "3b": {
+    "n": 1830,
+    "uacr": 176,
+    "pct": 9.6
+   },
+   "4": {
+    "n": 978,
+    "uacr": 172,
+    "pct": 17.6
+   },
+   "5": {
+    "n": 1358,
+    "uacr": 266,
+    "pct": 19.6
+   }
+  }
+ },
+ "any_urine": {
+  "n": 5771,
+  "pct": 63.17
+ },
+ "persistent": {
+  "n": 577,
+  "pct_all_low": 6.32,
+  "uacr_n": 126,
+  "uacr_pct": 21.84,
+  "uacr_n_within_90d": 126
+ },
+ "a_categories": {
+  "n": 898,
+  "A1": 124,
+  "A2": 242,
+  "A3": 532,
+  "albuminuria_pct": 86.2
+ },
+ "departments": {
+  "肾病内科门诊": {
+   "n": 1054,
+   "uacr": 175
+  },
+  "肾病内科病房": {
+   "n": 637,
+   "uacr": 329
+  },
+  "心血管内科门诊": {
+   "n": 582,
+   "uacr": 19
+  },
+  "综合医疗科病房": {
+   "n": 390,
+   "uacr": 48
+  },
+  "肿瘤科门诊": {
+   "n": 376,
+   "uacr": 13
+  },
+  "内分泌风湿病科门诊": {
+   "n": 285,
+   "uacr": 90
+  },
+  "急诊医学科门诊": {
+   "n": 245,
+   "uacr": 18
+  },
+  "血液透析门诊": {
+   "n": 237,
+   "uacr": 2
+  },
+  "重症医学科病房": {
+   "n": 232,
+   "uacr": 6
+  },
+  "心血管内科Ⅲ病区": {
+   "n": 224,
+   "uacr": 5
+  },
+  "心血管内科Ⅱ病区": {
+   "n": 217,
+   "uacr": 4
+  },
+  "心血管内科Ⅰ病区": {
+   "n": 216,
+   "uacr": 7
+  },
+  "泌尿男科病房": {
+   "n": 199,
+   "uacr": 4
+  },
+  "心血管疾病诊疗中心心脏急重症病区": {
+   "n": 176,
+   "uacr": 3
+  },
+  "泌尿外科门诊": {
+   "n": 168,
+   "uacr": 3
+  },
+  "消化内科Ⅰ病区": {
+   "n": 158,
+   "uacr": 3
+  },
+  "神经重症医学科(ICU)": {
+   "n": 157,
+   "uacr": 3
+  },
+  "神经内科门诊": {
+   "n": 156,
+   "uacr": 3
+  },
+  "消化内科Ⅱ病区": {
+   "n": 142,
+   "uacr": 2
+  },
+  "感染性疾病门诊": {
+   "n": 134,
+   "uacr": 2
+  }
+ },
+ "labs": {
+  "ALT": 8608,
+  "Hb": 8680,
+  "TC": 4996,
+  "A1c": 2114
+ },
+ "pair": {
+  "n": 2006,
+  "egfr_lt60": 684,
+  "egfr_lt60_pct": 34.1,
+  "albuminuria": 1009,
+  "albuminuria_pct": 50.3,
+  "projection_untested": 4144
+ },
+ "retired": {
+  "2,367/1,259/4,382": "old pair; not used",
+  "5,687": "old any-urine; not used",
+  "125/243/530": "old A1/A2/A3; not used",
+  "580/18, 1,050/175, 644/333": "old department table; not used",
+  "31.4": "old median; not used",
+  "34.0/2,800": "eGFR<60 mislabeled as albuminuria; not used",
+  "5.8/19.5": "old stage coverage; not used"
+ }
+}
